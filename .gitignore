@@ -1,0 +1,42 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Local configuration
+local.properties
+
+# Local Android SDK (repo-local toolchain, not committed)
+.tools/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# Kotlin
+*.kotlin_module
+
+# Log files
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Android captures
+captures/
+
+# Keystore files
+*.jks
+*.keystore
+
+# Generated APK/AAB
+*.apk
+*.aab
